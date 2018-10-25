@@ -1,3 +1,3 @@
-[[https://github.com/utcoupe/coupe18/blob/master/doc/software_architecture/system_init_workflow.jpg|alt=system_init_workflow]]
+<p align="center"><img src="img/system_init_workflow.jpg" alt="Init workflow scheme" style="margin:auto"/></p>
 
-TODO explain ^^
+//TODO explain ^^
