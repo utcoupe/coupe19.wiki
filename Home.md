@@ -1,4 +1,4 @@
-Welcome to coupe18's wiki! Here you'll find all the documentation you need to understand how the current system works. If you start developing things and contributing to the project, don't forget to update and/or add to this wiki. 
+Welcome to coupe19's wiki! Here you'll find all the documentation you need to understand how the current system works. If you start developing things and contributing to the project, don't forget to update and/or add to this wiki. 
 
 You'll first find general articles on how the system is organized. Below are also a summary of all the wiki pages related to all the system's nodes. Happy reading! 📚
 
